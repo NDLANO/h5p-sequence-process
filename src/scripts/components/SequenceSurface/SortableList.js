@@ -349,8 +349,7 @@ const SortableList = ({ params, onUserInputChange, collectExportValues, reset, d
             return { ...list, items: [item] };
           }
           return list;
-        })
-      );
+        }));
 
       setUnassignedItemIds((items) => items.filter((i) => i !== item));
 
@@ -372,8 +371,7 @@ const SortableList = ({ params, onUserInputChange, collectExportValues, reset, d
             return { ...list, items: [] };
           }
           return list;
-        })
-      );
+        }));
 
       // Add item to top of unassigned items
       setUnassignedItemIds((items) => [item, ...items]);
